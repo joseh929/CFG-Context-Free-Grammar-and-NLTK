@@ -1,0 +1,17 @@
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+
+# Runtime/generated files
+counter.txt
+
+# OS/editor files
+.DS_Store
+Thumbs.db
