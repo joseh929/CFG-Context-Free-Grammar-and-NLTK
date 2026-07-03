@@ -37,3 +37,9 @@ aabbbb
 aaabbbbb
 aaaabbbbbb
 ```
+
+## Expected Output
+
+View the expected output in Google Colab:
+
+https://colab.research.google.com/notebooks/intro.ipynb#scrollTo=iMEScMhc7UFU&fullscreenOutput=true
