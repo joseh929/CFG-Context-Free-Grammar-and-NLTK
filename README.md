@@ -1,4 +1,4 @@
-# PyroLab
+# CFG Context-Free Grammar and NLTK
 
 Python networking and parsing lab examples.
 
