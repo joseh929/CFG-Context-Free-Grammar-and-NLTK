@@ -1,6 +1,7 @@
 from nltk import CFG
 from nltk.parse import EarleyChartParser
 
+
 cfg = CFG.fromstring("""
 S -> A | B
 A -> 'a' A 'b' | 'a' B | A 'a' | 'a'
@@ -8,6 +9,7 @@ B -> 'b' B 'a' | 'b' B | B 'b' | 'b'
 """)
 
 parser = EarleyChartParser(cfg)
+
 
 def show_trees(string, label, max_trees=3):
     tokens = list(string)
@@ -24,7 +26,13 @@ def show_trees(string, label, max_trees=3):
         print()
         tree.pretty_print(unicodelines=False, nodedist=1)
 
-test_strings = ["abb", "aabbb", "aabbbb", "aaabbbbb", "aaaabbbbbb"]
 
-for s in test_strings:
-    show_trees(s, repr(s))
+def main():
+    test_strings = ["abb", "aabbb", "aabbbb", "aaabbbbb", "aaaabbbbbb"]
+
+    for s in test_strings:
+        show_trees(s, repr(s))
+
+
+if __name__ == "__main__":
+    main()
