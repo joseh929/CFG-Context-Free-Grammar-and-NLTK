@@ -2,11 +2,12 @@
 
 This project demonstrates parsing strings with a context-free grammar using NLTK's `EarleyChartParser`.
 
-The script defines a grammar over the symbols `a` and `b`, parses sample strings, prints the number of parse trees found, and displays up to three parse trees for each string.
+The script defines a grammar over the symbols `a` and `b`, parses sample strings from `test_cases.txt`, prints the number of parse trees found, and displays up to three compact parse trees for each string.
 
 ## File
 
 - `main.py` - defines the grammar, runs the parser, and prints parse trees.
+- `test_cases.txt` - contains the test strings parsed by the program.
 
 ## Requirements
 
@@ -25,9 +26,9 @@ pip install -r requirements.txt
 python main.py
 ```
 
-## Sample Strings
+## Test Cases
 
-The script currently tests:
+Add one test string per line in `test_cases.txt`:
 
 ```text
 abb

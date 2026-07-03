@@ -1,0 +1,6 @@
+# Add one test string per line.
+abb
+aabbb
+aabbbb
+aaabbbbb
+aaaabbbbbb
