@@ -43,3 +43,7 @@ aaaabbbbbb
 View the expected output in Google Colab:
 
 https://colab.research.google.com/notebooks/intro.ipynb#scrollTo=iMEScMhc7UFU&fullscreenOutput=true
+
+## License
+
+This project is licensed under the MIT License. See `LICENSE` for details.
