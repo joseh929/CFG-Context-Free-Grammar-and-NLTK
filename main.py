@@ -1,4 +1,4 @@
-from nltk import CFG, Tree
+from nltk import CFG
 from nltk.parse import EarleyChartParser
 
 cfg = CFG.fromstring("""
@@ -22,7 +22,7 @@ def show_trees(string, label, max_trees=3):
         print(f"\n  Tree #{i}:")
         print(f"  {tree}")
         print()
-        tree.pretty_print(unicodelines=True, nodedist=1)
+        tree.pretty_print(unicodelines=False, nodedist=1)
 
 test_strings = ["abb", "aabbb", "aabbbb", "aaabbbbb", "aaaabbbbbb"]
 
